@@ -1,0 +1,30 @@
+{
+  "name": "correlation-log",
+  "version": "1.6.0",
+  "description": "JSON logger with request-id correlation carried across async calls",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "lib/"
+  ],
+  "keywords": [
+    "log",
+    "logger",
+    "json",
+    "request-id",
+    "correlation",
+    "tracing",
+    "observability"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dav-tester/correlation-log.git"
+  },
+  "author": "dav-tester"
+}
